@@ -60,3 +60,11 @@ sourceandcharm.sh
 # secrets
 /secrets
 !/secrets/.keep
+
+# virtualenv
+.venv
+venv/
+ENV/
+
+# python-version
+.python-version
